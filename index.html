@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sketch 2000 - Notebook Edition</title>
+    <script src="script.js" defer></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="notebook-container">
+        <!-- Sidebar as the "Cover" or "Tab" section -->
+        <aside id="menu">
+            <h2>Sketch 2000</h2>
+            <div class="menu-section">
+                <h3>Tools</h3>
+                <label for="colorPicker">Ink Color:</label>
+                <input type="color" id="colorPicker" value="#ff0000">
+                <button id="clearBtn">Eraser (Clear All)</button>
+            </div>
+
+            <div class="menu-section">
+                <h3>New Page</h3>
+                <input type="number" id="grid_size" placeholder="Size (1-100)">
+                <button id="start">Rip & Start</button>
+            </div>
+
+            <div class="menu-section">
+                <h3>Archive</h3>
+                <input type="text" id="saveName" placeholder="Entry Title...">
+                <button id="saveBtn" class="primary">Save to Diary</button>
+                <hr>
+                <select id="saveSelector">
+                    <option value="">-- Load Entry --</option>
+                </select>
+                <button id="loadBtn">Open Entry</button>
+                <button id="deleteBtn">Burn Entry</button>
+            </div>
+        </aside>
+
+        <!-- Main Grid as the "Paper" -->
+        <main id="paper-area">
+            <div id="grid"></div>
+        </main>
+    </div>
+</body>
+</html>

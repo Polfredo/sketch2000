@@ -1,0 +1,84 @@
+body {
+    background-color: #353b48; /* Dark desk background */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    font-family: 'Courier New', Courier, monospace;
+}
+
+.notebook-container {
+    display: flex;
+    background: #f1f2f6;
+    padding: 10px;
+    border-radius: 5px;
+    box-shadow: 20px 20px 60px rgba(0,0,0,0.5);
+    border-left: 15px solid #2f3640; /* Book spine */
+}
+
+/* Fancy Sidebar Menu */
+#menu {
+    width: 220px;
+    background: #2f3640;
+    color: #f1f2f6;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    border-radius: 0 5px 5px 0;
+}
+
+#menu h2 { color: #e1b12c; margin-top: 0; font-size: 1.2rem; }
+#menu h3 { font-size: 0.9rem; text-transform: uppercase; border-bottom: 1px solid #7f8fa6; }
+
+.menu-section { display: flex; flex-direction: column; gap: 8px; }
+
+/* Notebook Paper Styling */
+#paper-area {
+    background-color: #fff;
+    background-image: linear-gradient(#e1e1e1 1px, transparent 1px);
+    background-size: 100% 25px; /* Lined paper look */
+    padding: 40px;
+    border-left: 2px solid #ff7979; /* Red margin line */
+}
+
+#grid {
+    display: flex;
+    flex-wrap: wrap;
+    width: 500px;
+    height: 500px;
+    background: white;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    border: 1px solid #ccc;
+}
+
+/* Grid Cells */
+#grid p {
+    box-sizing: border-box;
+    border: 0.1px solid rgba(0,0,0,0.05); /* Very faint grid */
+    margin: 0;
+}
+
+/* Buttons and Inputs */
+button {
+    background: #7f8fa6;
+    color: white;
+    border: none;
+    padding: 10px;
+    cursor: pointer;
+    border-radius: 3px;
+    transition: 0.3s;
+}
+
+button:hover { background: #e1b12c; color: #2f3640; }
+button.primary { background: #44bd32; }
+#deleteBtn { background: transparent; color: #ff7979; border: 1px solid #ff7979; margin-top: 10px; }
+#deleteBtn:hover { background: #ff7979; color: white; }
+
+input, select {
+    padding: 8px;
+    border-radius: 3px;
+    border: none;
+    background: #f1f2f6;
+}
